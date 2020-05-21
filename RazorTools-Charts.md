@@ -1,7 +1,7 @@
-# Mvc.RazorTools.Charts
+# Charts
 Create simple charts in you Raor views. This library wraps morris.js charts along with some other tools.
 
-### Bar Chart
+## Bar Chart
 The sample code below generates a bar chart.
 
 	@Html.RenderChart(new RazorBarChart("monthlyPrecipitation")
@@ -18,7 +18,7 @@ The resulting chart is shown below.
 
 ![Bar Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-1.png)
 
-### Line Chart
+## Line Chart
 The sample code below generates a line chart.
 
 	@Html.RenderChart(new RazorLineChart("actualPrecipitation")
@@ -39,7 +39,7 @@ The sample code below generates a line chart.
 
 ![Line Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-2.png)
 
-### Donut Chart
+## Donut Chart
 The sample code below generates a donut chart.
 
 	@Html.RenderChart(new RazorDonutChart("seasonalPrecipitation")
@@ -52,7 +52,7 @@ The sample code below generates a donut chart.
 
 ![Donut Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-3.png)
 
-### Area Chart
+## Area Chart
 The sample code below generates an area chart.
 
 	@Html.RenderChart(new RazorAreaChart("totalPrecipitation")
@@ -73,7 +73,7 @@ The sample code below generates an area chart.
 
 ![Area Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-4.png)
 
-### Data
+## Data
 
 In each of the samples above, the chart data is retrieved from a controller action.
 
