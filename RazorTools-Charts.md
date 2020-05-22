@@ -1,5 +1,5 @@
 # Charts
-Create simple charts in you Raor views. This library wraps morris.js charts along with some other tools.
+Create simple charts in you Razor views. This library wraps morris.js charts along with some other tools.
 
 ## Bar Chart
 The sample code below generates a bar chart.
