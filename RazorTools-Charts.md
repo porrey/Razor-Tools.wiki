@@ -1,18 +1,15 @@
-# Charts
-Create simple charts in you Razor views. This library wraps morris.js charts along with some other tools.
-
 ## Bar Chart
 The sample code below generates a bar chart.
 
-	@Html.RenderChart(new RazorBarChart("monthlyPrecipitation")
-	{
-		DataUrl = this.Url.Action("MonthlyPrecipitation", "Home"),
-		XKey = "month",
-		YKeys = new string[] { "avg", "rec", "actual" },
-		Labels = new string[] { "Average", "Record", "Actual" },
-		GridTextSize = gridTextSize,
-		BarColors = colors
-	})
+	@(BarChart.Create()
+	          .WithId("monthlyPrecipitation1")
+		  .UsingDataFrom(this.Url.Action("MonthlyPrecipitation", "Home"))
+		  .WithXKey("month")
+		  .WithYKeys(new string[] { "avg", "rec", "actual" })
+		  .WithLabels(new string[] { "Average", "Record", "Actual" })
+		  .WithGridTextSize(gridTextSize)
+		  .WithBarColors(colors)
+		  .HideHover(HideHoverState.Auto))
 
 The resulting chart is shown below.
 
