@@ -1,7 +1,16 @@
 ## Bar Chart
 The sample code below generates a bar chart.
 		
-	@(Chart.Create&lt;RazorBarChart&gt;()		.WithId("monthlyPrecipitation1")		.UsingDataFrom(this.Url.Action("MonthlyPrecipitation", "Home"))		.WithXKey("month")		.WithYKeys(new string[] { "avg", "rec", "actual" })		.WithLabels(new string[] { "Average", "Record", "Actual" })		.WithGridTextSize(gridTextSize)		.WithBarColors(colors)		.WithHoverState(ChartHoverState.Auto)		.AllowResizing())
+	@(Chart.Create<RazorBarChart>()
+		.WithId("monthlyPrecipitation1")
+		.UsingDataFrom(this.Url.Action("MonthlyPrecipitation", "Home"))
+		.WithXKey("month")
+		.WithYKeys(new string[] { "avg", "rec", "actual" })
+		.WithLabels(new string[] { "Average", "Record", "Actual" })
+		.WithGridTextSize(gridTextSize)
+		.WithBarColors(colors)
+		.WithHoverState(ChartHoverState.Auto)
+		.AllowResizing())
 The resulting chart is shown below.
 
 ![Bar Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-1.png)
@@ -9,7 +18,17 @@ The resulting chart is shown below.
 ## Stacked Bar Chart
 The sample code below generates a bar chart.
 
-	@(Chart.Create&lt;RazorBarChart&gt;()		.WithId("monthlyPrecipitation2")		.UsingDataFrom(this.Url.Action("MonthlyPrecipitation", "Home"))		.WithXKey("month")		.WithYKeys(new string[] { "avg", "rec", "actual" })		.WithLabels(new string[] { "Average", "Record", "Actual" })		.WithGridTextSize(gridTextSize)		.WithBarColors(colors)		.AsStacked()		.WithHoverState(ChartHoverState.True)		.AllowResizing())
+	@(Chart.Create<RazorBarChart>()
+		.WithId("monthlyPrecipitation2")
+		.UsingDataFrom(this.Url.Action("MonthlyPrecipitation", "Home"))
+		.WithXKey("month")
+		.WithYKeys(new string[] { "avg", "rec", "actual" })
+		.WithLabels(new string[] { "Average", "Record", "Actual" })
+		.WithGridTextSize(gridTextSize)
+		.WithBarColors(colors)
+		.AsStacked()
+		.WithHoverState(ChartHoverState.True)
+		.AllowResizing())
 The resulting chart is shown below.
 
 ![Bar Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-2.png)
@@ -17,7 +36,21 @@ The resulting chart is shown below.
 ## Line Chart
 The sample code below generates a line chart.
 
-	@(Chart.Create&lt;RazorBarChart&gt;()		.WithId("actualPrecipitation")		.UsingDataFrom(this.Url.Action("ActualPrecipitation", "Home"))		.WithHeight("350px")		.WithXKey("month")		.WithYKeys(new string[] { "a2103", "a2012" })		.WithLabels ( new string[] { "2013", "2012" })		.WithXLabelAngle(60)		.WithDateFormat (new DateFormatter("MMMM"))		.WithXLabels(xLabel.Month)		.WithXLabelFormat(new DateFormatter("MMMM"))		.WithGridTextSize(gridTextSize)		.WithFillOpacity (fillOpacity)		.WithYmax ("8")		.AllowResizing())
+	@(Chart.Create<RazorLineChart>()
+		.WithId("actualPrecipitation")
+		.UsingDataFrom(this.Url.Action("ActualPrecipitation", "Home"))
+		.WithHeight("350px")
+		.WithXKey("month")
+		.WithYKeys(new string[] { "a2103", "a2012" })
+		.WithLabels ( new string[] { "2013", "2012" })
+		.WithXLabelAngle(60)
+		.WithDateFormat (new DateFormatter("MMMM"))
+		.WithXLabels(xLabel.Month)
+		.WithXLabelFormat(new DateFormatter("MMMM"))
+		.WithGridTextSize(gridTextSize)
+		.WithFillOpacity (fillOpacity)
+		.WithYmax ("8")
+		.AllowResizing())
 The resulting chart is shown below.
 
 ![Line Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-3.png)
@@ -25,7 +58,13 @@ The resulting chart is shown below.
 ## Donut Chart 1
 The sample code below generates a donut chart.
 
-	@(Chart.Create&lt;RazorBarChart&gt;()		.WithId("seasonalPrecipitation")		.UsingDataFrom(this.Url.Action("SeasonalPrecipitation", "Home"))		.WithColors(colors)		.WithFormatter(new AppendFormatter(" in"))		.WithLabelColor("#BBBBBB")		.AllowResizing())
+	@(Chart.Create<RazorDonutChart>()
+		.WithId("seasonalPrecipitation")
+		.UsingDataFrom(this.Url.Action("SeasonalPrecipitation", "Home"))
+		.WithColors(colors)
+		.WithFormatter(new AppendFormatter(" in"))
+		.WithLabelColor("#BBBBBB")
+		.AllowResizing())
 The resulting chart is shown below.
 
 ![Donut Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-4.png)
@@ -33,7 +72,16 @@ The resulting chart is shown below.
 ## Donut Chart 2
 The sample code below generates a slightly different donut chart.
 
-	@(Chart.Create&lt;RazorBarChart&gt;()		.WithId("fiveYearTotals")		.UsingDataFrom(this.Url.Action("FiveYearTotals", "Home"))		.WithHeight("200px")		.WithColors(colors)		.WithFormatter(new AppendFormatter(" in"))		.WithLabelColor("#BBBBBB")		.WithBackgroundColor("#353535")		.AllowResizing()		.PreventResizing())
+	@(Chart.Create<RazorDonutChart>()
+		.WithId("fiveYearTotals")
+		.UsingDataFrom(this.Url.Action("FiveYearTotals", "Home"))
+		.WithHeight("200px")
+		.WithColors(colors)
+		.WithFormatter(new AppendFormatter(" in"))
+		.WithLabelColor("#BBBBBB")
+		.WithBackgroundColor("#353535")
+		.AllowResizing()
+		.PreventResizing())
 The resulting chart is shown below.
 
 ![Donut Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-5.png)
@@ -42,7 +90,21 @@ The resulting chart is shown below.
 The sample code below generates a bar chart.
 
 	The sample code below generates an area chart.
-	@(Chart.Create&lt;RazorBarChart&gt;()		.WithId("totalPrecipitation")		.UsingDataFrom(this.Url.Action("TotalPrecipitation", "Home"))		.WithXKey("month")		.WithYKeys(new string[] { "tot" })		.WithLabels(new string[] { "Year to Date" })		.WithLineSmoothing()		.WithFillOpacity(fillOpacity)		.WithPostUnits("in")		.WithGridTextSize(gridTextSize)		.WithLineColors(colors)		.WithDateFormat(new DateFormatter("MMMM, YYYY"))		.WithXLabels(xLabel.Month)		.WithXLabelFormat(new DateFormatter("MMMM"))		.AllowResizing())
+	@(Chart.Create<RazorAreaChart>()
+		.WithId("totalPrecipitation")
+		.UsingDataFrom(this.Url.Action("TotalPrecipitation", "Home"))
+		.WithXKey("month")
+		.WithYKeys(new string[] { "tot" })
+		.WithLabels(new string[] { "Year to Date" })
+		.WithLineSmoothing()
+		.WithFillOpacity(fillOpacity)
+		.WithPostUnits("in")
+		.WithGridTextSize(gridTextSize)
+		.WithLineColors(colors)
+		.WithDateFormat(new DateFormatter("MMMM, YYYY"))
+		.WithXLabels(xLabel.Month)
+		.WithXLabelFormat(new DateFormatter("MMMM"))
+		.AllowResizing())
 The resulting chart is shown below.
 
 ![Area Chart](https://github.com/porrey/Razor-Tools/raw/master/Images/chart-sample-6.png)
