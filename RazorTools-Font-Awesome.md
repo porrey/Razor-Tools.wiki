@@ -29,7 +29,7 @@ Open **_ViewImports.cshtml** and the using statement shown below to the end of t
 
 ### Add the \<script\> Tag
 
-Finally, add the script tag to your **_Layout.cshtml** file at the boottom of the page before the </body> tag.
+Finally, add the script tag to your **_Layout.cshtml** file at the bottom of the page before the \</body\> tag.
 
 	<script src="https://kit.fontawesome.com/xxxxxxxxxx.js" crossorigin="anonymous"></script>
 	
@@ -53,7 +53,32 @@ The next section shows how to query the library for free and pro versions.
 
 In the sample application Bootstrap 4 with a basic theme is in place.
 
-	<ul class="list-group mb-5 w-50">		<li class="list-group-item d-flex justify-content-between align-items-center active">			<span>@FaIcons.Comment.Create().WithStyle(FaStyles.Solid) Version</span>			<span class="badge badge-primary badge-pill">@FaIconSet.Version</span>		</li>		<li class="list-group-item d-flex justify-content-between align-items-center">			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Total Icons</span>			<span class="badge badge-primary badge-pill">@FaIconSet.All.Count().ToString("#,###")</span>		</li>		<li class="list-group-item d-flex justify-content-between align-items-center">			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Free Icons</span>			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Free) == FaLicenseType.Free).Count().ToString("#,###")</span>		</li>		<li class="list-group-item d-flex justify-content-between align-items-center">			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Free Icon Variations</span>			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Free) == FaLicenseType.Free).SelectMany(t => t.Value.FreeStyles).Count().ToString("#,###")</span>		</li>		<li class="list-group-item d-flex justify-content-between align-items-center">			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Pro Icons</span>			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Pro) == FaLicenseType.Pro).Count().ToString("#,###")</span>		</li>		<li class="list-group-item d-flex justify-content-between align-items-center">			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Pro Icon Variations</span>			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Pro) == FaLicenseType.Pro).SelectMany(t => t.Value.ProStyles).Count().ToString("#,###")</span>		</li>	</ul>
+	<ul class="list-group mb-5 w-50">
+		<li class="list-group-item d-flex justify-content-between align-items-center active">
+			<span>@FaIcons.Comment.Create().WithStyle(FaStyles.Solid) Version</span>
+			<span class="badge badge-primary badge-pill">@FaIconSet.Version</span>
+		</li>
+		<li class="list-group-item d-flex justify-content-between align-items-center">
+			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Total Icons</span>
+			<span class="badge badge-primary badge-pill">@FaIconSet.All.Count().ToString("#,###")</span>
+		</li>
+		<li class="list-group-item d-flex justify-content-between align-items-center">
+			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Free Icons</span>
+			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Free) == FaLicenseType.Free).Count().ToString("#,###")</span>
+		</li>
+		<li class="list-group-item d-flex justify-content-between align-items-center">
+			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Free Icon Variations</span>
+			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Free) == FaLicenseType.Free).SelectMany(t => t.Value.FreeStyles).Count().ToString("#,###")</span>
+		</li>
+		<li class="list-group-item d-flex justify-content-between align-items-center">
+			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Pro Icons</span>
+			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Pro) == FaLicenseType.Pro).Count().ToString("#,###")</span>
+		</li>
+		<li class="list-group-item d-flex justify-content-between align-items-center">
+			<span>@FaIcons.ChevronCircleRight.Create().WithStyle(FaStyles.Solid) Pro Icon Variations</span>
+			<span class="badge badge-primary badge-pill">@FaIconSet.All.Where(t => (t.Value.License & FaLicenseType.Pro) == FaLicenseType.Pro).SelectMany(t => t.Value.ProStyles).Count().ToString("#,###")</span>
+		</li>
+	</ul>
 
 The code above is place in a Razor page and generates the output shown below.
 
@@ -91,7 +116,11 @@ Two icons can be stacked on top of each other to create a new icon. Additional o
 
 The code below shows how to create a stacked icon.
 
-	@using (Html.BeginFaStack(FaSizes.Lg2x))	{		@FaIcons.Sun.Create().WithStyle(FaStyles.Solid).WithStackAttribute(FaStackAttributes.Stack2x)		@FaIcons.Thermometer.Create().WithStyle(FaStyles.Solid).WithStackAttribute(FaStackAttributes.Stack1x).WithOption(FaOptions.Inverse)	}
+	@using (Html.BeginFaStack(FaSizes.Lg2x))
+	{
+		@FaIcons.Sun.Create().WithStyle(FaStyles.Solid).WithStackAttribute(FaStackAttributes.Stack2x)
+		@FaIcons.Thermometer.Create().WithStyle(FaStyles.Solid).WithStackAttribute(FaStackAttributes.Stack1x).WithOption(FaOptions.Inverse)
+	}
 	
 The code above results in the image shown below.
 
