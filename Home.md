@@ -49,7 +49,7 @@ For more information see the documentation in the repo Wiki pages: [RazorTools -
 ![](https://github.com/porrey/Razor-Tools/raw/master/Images/Mvc.RazorTools.FontAwesome-64.png)
 
 ### Overview
-Use [Font Awesome](https://fontawesome.com/) icon in your views with a fluent API. referenc your Font Awesome package or download and install the files locally.
+Use [Font Awesome](https://fontawesome.com/) icons in your views with a fluent API. Reference your Font Awesome package or download and install the files locally.
 ### Install
 To install use the .NET CLI
 
@@ -58,5 +58,6 @@ To install use the .NET CLI
 or Package manager
 
 	PM>Install-Package Mvc.RazorTools.FontAwesome
+
 ### Documentation
 For more information see the documentation in the repo Wiki pages: [RazorTools - Font Awesome documentation](https://github.com/porrey/Razor-Tools/wiki/Font-Awesome).
