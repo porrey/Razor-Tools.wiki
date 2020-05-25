@@ -60,4 +60,4 @@ or Package manager
 	PM>Install-Package Mvc.RazorTools.FontAwesome
 
 ### Documentation
-For more information see the documentation in the repo Wiki pages: [RazorTools - Font Awesome documentation](https://github.com/porrey/Razor-Tools/wiki/Font-Awesome).
+For more information see the documentation in the repo Wiki pages: [RazorTools - Font Awesome documentation](https://github.com/porrey/Razor-Tools/wiki/RazorTools-Font-Awesome).
