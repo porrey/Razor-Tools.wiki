@@ -67,6 +67,12 @@ An icon can be easily changed using the **WithSize()** extension with **FaSizes*
 	
 The sizes can be **Xs**, **Sm**, **Lg** and **Lg2x** to **Lg10x**. Intellisense in the Visual Studio IDE will show you all of the available options.
 
+> #### TIP: To break the code across mutiple lines wrap the code block in @() as shown below.
+
+	@(FaIcons.Comment.Create()
+		.WithStyle(FaStyles.Solid)
+		.WithSize(FaSizes.Lg2x))
+
 ### Available Options
 
 #### Transform
